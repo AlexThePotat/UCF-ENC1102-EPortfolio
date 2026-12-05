@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research ePortfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-academic: a student's case to a professor, calm and evidence-led
+   IDEA an archive catalogue: each outcome is a case file, each artifact a catalogued object with its tags
+   PICTURE the two objects studied this semester, the family shirt and a strip of ten coded film scenes
+   COLOUR white ground, ink, forest green #166534 as the dominant field, deep indigo support, carmine accent for codes
+   TYPE Newsreader display + Public Sans text
+   LAYOUT sticky tab bar; home = statement left of the two objects; outcome pages = definition band, then artifact rows (evidence beside reflection); stack under 700px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16131a);--ink:light-dark(#1c1922,#efe9e4);--mut:light-dark(#5a5560,#b4abb0);--peach:#166534;--peach2:light-dark(#dcfce7,#0f2a1a);--ind:light-dark(#2a2f86,#a9b0ff);--red:light-dark(#b3122a,#ff7a8a);--line:light-dark(#e3dcd6,#3a3238);--card:light-dark(#ffffff,#1e1a21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.015em;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(26px,3.2vw,34px)}h3{font-size:22px}
+p{margin:0 0 1em;max-width:68ch}
+img{max-width:100%;display:block}
+a{color:var(--ind)}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
+.nav .wrap{display:flex;align-items:center;gap:6px;padding:0 16px;max-width:none;overflow-x:auto;scrollbar-width:none}
+.nav b{flex:none;font-family:Newsreader,serif;font-size:19px;margin-right:20px;white-space:nowrap}
+.nav a{flex:none;color:inherit;text-decoration:none;padding:15px 12px;font-size:14.5px;border-bottom:3px solid transparent;white-space:nowrap}
+.nav a:hover{background:color-mix(in srgb,var(--bg) 12%,transparent)}
+.nav a[aria-current]{border-bottom-color:var(--peach);font-weight:700}
+.nav a:focus-visible{outline:2px solid var(--peach);outline-offset:-4px}
+</style>
+<nav class="nav" aria-label="Portfolio pages"><div class="wrap" id="tabs">
+<b>Final EPortfolio</b>
+<a href="#home">Home</a>
+<a href="#inquiry">Generating Inquiry</a>
+<a href="#multimodal">Multiple Ways of Writing</a>
+<a href="#literacy">Information Literacy</a>
+<a href="#genre">Research Genre Production</a>
+<a href="#knowledge">Contributing Knowledge</a>
+<a href="#revision">Revision</a>
+<a href="#conclusion">Conclusion</a>
+</div></nav>
+
+<style>
+.page{display:none}.page.on{display:block}
+.hero{background:var(--peach);color:#fff}.hero .tag{color:var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.hero p{font-size:17px}
+.objs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
+.tag{background:var(--card);border:1px solid var(--line);padding:10px;display:flex;flex-direction:column}
+.tag img{width:100%;aspect-ratio:3/4;object-fit:cover;flex:1}
+.tag small{display:block;font-size:13px;color:var(--mut);padding-top:8px}
+.tag strong{font-size:14px}
+.strip{display:flex;flex-direction:column;gap:5px;flex:1}
+.sc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 8px;padding:6px 8px;border-left:4px solid var(--ind);background:var(--peach2);font-size:13px;line-height:1.3}
+.sc.o{border-left-color:var(--red)}
+.sc i{font-style:normal;color:var(--mut);grid-column:1/-1}
+.code{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 5px;border:1px solid currentColor;color:var(--red);margin-right:3px;white-space:nowrap}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.objs{grid-template-columns:minmax(0,1fr)}.tag img{aspect-ratio:4/3}}
+</style>
+
+<section class="page" id="p-home">
+<div class="band hero"><div class="wrap">
+<div>
+<h1>Artifact to Allegory: How Two Papers Changed My Way of Research</h1>
+<p>Welcome! This ePortfolio contains my two major writing assignments and proof that I met all six course outcomes for this research writing course. My portfolio is based on two artifacts which I created in this semester: An analysis of a shirt (cultural artifact) that has gone through three generations of my family and my Final Research Paper – qualitative content analysis of political rhetoric in both the original and prequel <em>Star Wars</em> trilogies.</p>
+<p>By using the tabs above, you can go through one page per outcome. Each page describes each outcome in my own words, presents two or three artifacts, and reflects on them.</p>
+</div>
+<div class="objs" aria-label="Conclusion pages of the two papers">
+<figure class="tag" style="margin:0"><img src="img/mm-conclusion.jpg" alt="Conclusion page of the Literature Review, the multimodal analysis of the family shirt" style="aspect-ratio:auto;object-fit:contain"></figure>
+<figure class="tag" style="margin:0"><img src="img/rp-conclusion.jpg" alt="Conclusion page of the Final Research Paper on political rhetoric in Star Wars" style="aspect-ratio:auto;object-fit:contain"></figure>
+</div>
+</div></div>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.map{display:grid;gap:8px;align-content:start}
+.map a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:12px 14px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--card)}
+.map a:hover{border-color:var(--ind)}
+.map a span{color:var(--mut);font-size:14px;white-space:nowrap}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band"><div class="wrap two">
+<div>
+<h2>Researcher's statement</h2>
+<p>When I entered this class, my impression of writing and research was that I would do some quick research and write once I was done with the process of thinking about the issue I had in mind. The two projects contained in this portfolio have made me look at things from an opposite perspective. Both of these involved me having something familiar – my grandmother’s shirt and a film series I have grown up watching - and taking enough time to notice all the details that I had failed to see before.</p>
+<p>As a researcher, I have realized that I can only be most attentive if I take notes before I interpret. In the case of <em>Star Wars</em> project, I had to take notes of everything that happened in each scene, since I was familiar with the whole plot. I did not want my knowledge to interpret the film for me. As far as the shirt is concerned, interviews with my grandma and uncle have helped me understand stains and holes on it.</p>
+<p>My greatest skill set is creating something I can actually articulate (a six-code code book used for ten scenes) and using pictures to make an argument instead of just decorating a page. What I hope to do in my major is apply both of these skills to asking questions from details and being clear about where my argument ends.</p>
+<p style="color:var(--mut);font-size:14px">I have kept this site anonymous. Screenshots of my papers have names removed from their headers.</p>
+</div>
+<div class="map">
+<h3>What you will find</h3>
+<a href="#inquiry">Generating inquiry<span>3 artifacts</span></a>
+<a href="#multimodal">Multiple ways of writing<span>3 artifacts</span></a>
+<a href="#literacy">Information literacy<span>3 artifacts</span></a>
+<a href="#genre">Research genre production<span>3 artifacts</span></a>
+<a href="#knowledge">Contributing knowledge<span>3 artifacts</span></a>
+<a href="#revision">Revision<span>3 artifacts</span></a>
+<a href="#conclusion">Conclusion<span>Looking ahead</span></a>
+</div>
+</div></div>
+</section>
+
+<style>
+.def{background:var(--peach);color:#fff}.def .own{color:var(--ink)}
+.def .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.def .own{background:var(--card);padding:20px 22px;border:1px solid var(--line)}
+.def .own b{display:block;font-size:14px;color:var(--ind);margin-bottom:4px}
+.def .own p{margin:0}
+.def .mode{font-size:14px;color:rgba(255,255,255,.85);margin:0}
+.art{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);padding-block:clamp(26px,3.5vw,44px);border-top:1px solid var(--line)}
+.art:first-child{border-top:0}
+.art .ev{align-self:start;position:sticky;top:72px}
+.lbl{font-size:13.5px;font-weight:700;color:var(--ind);margin:0 0 6px}
+.shot{border:1px solid var(--line);background:#fff}
+.shot.crop{aspect-ratio:4/3;overflow:hidden}.shot.crop img{width:100%;object-position:top}
+figcaption{font-size:13.5px;color:var(--mut);padding-top:8px}
+blockquote{margin:0;padding:16px 20px;border-left:4px solid var(--peach);background:var(--peach2);font-family:Newsreader,serif;font-size:19px;line-height:1.4}
+blockquote cite{display:block;font:13.5px "Public Sans",sans-serif;color:var(--mut);margin-top:8px;font-style:normal}
+.tbl{overflow-x:auto;border:1px solid var(--line);background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;background:var(--peach2)}
+.qq{display:grid;gap:6px}.qq span{text-align:center;color:var(--red);font-size:20px;line-height:1}.qq blockquote:first-child{opacity:.8;font-size:17px}
+.next{background:var(--peach2)}
+.next .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.next p{margin:0;max-width:70ch}
+.btn{display:inline-block;padding:12px 18px;background:var(--ind);color:var(--bg);text-decoration:none;font-weight:600;white-space:nowrap}
+.btn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media(max-width:760px){.def .wrap,.art{grid-template-columns:minmax(0,1fr)}.art .ev{position:static}}
+</style>
+
+<!-- GENERATING INQUIRY -->
+<section class="page" id="p-inquiry">
+<div class="band def"><div class="wrap">
+<div><h1>Generating inquiry</h1><p class="mode">This page shows success: both projects grew from questions I actually wanted answered and connected them to conversations other people were already having.</p></div>
+<div class="own"><b>In my own words</b><p>Generating inquiry means asking a question I care about, then finding where other people are already talking about it and positioning my question so it adds to that talk instead of starting from nothing.</p></div>
+</div></div>
+<div class="band"><div class="wrap">
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 1 · Methodology Section → Research Paper, research question</p><div class="qq"><blockquote>How did George Lucas integrate the current geopolitical issues into the first and the second trilogy of <em>Star Wars</em>?<cite>Methodology Section, 23 October 2026</cite></blockquote><span aria-hidden="true">↓</span><blockquote>How do the original and prequel <em>Star Wars</em> trilogies use political rhetoric to portray the rise of authoritarian power and resistance to it, and how do those portrayals relate to geopolitical debates around the time the films were made?<cite>Final Research Paper, 10 November 2026</cite></blockquote></div></figure>
+<div><h3>A childhood interest turned into a real question</h3><p>I chose this question because it was genuinely mine. As a kid I watched <em>Star Wars</em> for the lightsaber fights; as I got older I started noticing the small political details George Lucas worked in. I wanted to know whether those details were doing something on purpose.</p><p>The question also changed as I worked on it. In my Methodology Section I asked how Lucas <em>integrated</em> geopolitics, which assumes intent I could never fully prove from interviews. By the final paper I asked how the films <em>portray</em> power and how that <em>relates</em> to the debates of their time, a question my evidence can actually answer.</p><p>The final question has two halves for a reason. The first half (how the films portray power and resistance) I could answer from the films themselves. The second half (how that relates to the politics of the time) forced me outside the films and into the debates of the 1970s–80s and the early 2000s. That second half is what connects a personal interest to a wider conversation.</p></div></div>
+
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 2 · Research Paper, Introduction</p><div class="shot crop"><img src="img/rp-intro.jpg" alt="Screenshot of the research paper introduction grouping scholars into conversations"></div><figcaption>Page 3 of the research paper: I group scholars into conversations before stating my own question.</figcaption></figure>
+<div><h3>Placing myself in the stream of other people's questions</h3><p>My introduction does not start with my question. It starts by mapping who is already talking: Immerwahr and Meyer on military technology and Vietnam, Casey and Kenny and Martins de Matos on how republics decay, and Kocsis, Bridwell et al. and Parkinson on how <em>Star Wars</em> and real politics borrow from each other.</p><p>Only after laying out those groups do I say, "Building on this academic literature," and state what my paper does. I wrote it in that order on purpose. It shows my reader that my question extends a conversation that already exists: I am testing the scholars' Vietnam and democratic-decay readings against specific scenes, side by side across both trilogies.</p></div></div>
+
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 3 · Literature Review, opening</p><div class="shot"><img src="img/shirt-holes.jpg" alt="Close-up of holes and fraying in the peach shirt" style="aspect-ratio:4/3;object-fit:cover;width:100%"></div><figcaption>Fig. 2 from the analysis: holes and fraying that started the question.</figcaption></figure>
+<div><h3>Asking why an ordinary object was kept</h3><p>My first project started from a smaller but equally real question: why would my grandmother keep a stained, holey shirt instead of throwing it away? Rather than answering it from my own assumptions, I interviewed my grandmother and my uncle and let their stories shape where the inquiry went.</p><p>The interviews opened up questions I had not planned on: immigration, children working at young ages, and a family philosophy that "everything has value." I then connected those to Jean Léon Boucher's research on intergenerational frugality, which gave my family's story a place in a scholarly conversation about why habits formed under hardship persist.</p></div></div>
+</div></div>
+<div class="band next"><div class="wrap"><p><b>Looking forward:</b> in my major I will start research the same way, by finding the conversation first and then asking what my question adds to it.</p><a class="btn" href="#multimodal">Next: Multiple ways of writing</a></div></div>
+</section>
+
+<!-- MULTIMODAL -->
+<section class="page" id="p-multimodal">
+<div class="band def"><div class="wrap">
+<div><h1>Multiple ways of writing</h1><p class="mode">This page shows success: in both projects I chose images, tables and spoken voices because the argument needed them.</p></div>
+<div class="own"><b>In my own words</b><p>Writing in multiple ways means choosing the mode (image, table, interview, layout) that carries a piece of evidence best, and being able to explain why that choice serves the research rather than decorating it.</p></div>
+</div></div>
+<div class="band"><div class="wrap">
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 1 · Literature Review, Fig. 1–3</p><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px"><img src="img/shirt-full.jpg" alt="Full shirt" style="aspect-ratio:3/4;object-fit:cover"><img src="img/shirt-holes.jpg" alt="Close-up of holes" style="aspect-ratio:3/4;object-fit:cover"><img src="img/shirt-stains.jpg" alt="Close-up of stains" style="aspect-ratio:3/4;object-fit:cover"></div><figcaption>My photographs: the whole shirt, then holes and fraying, then stains on the upper front.</figcaption></figure>
+<div><h3>Photographs as evidence, not embellishment</h3><p>My argument was about materiality: that the physical condition of the shirt carries its meaning. A paragraph can describe a stain, but a reader has to take my word for it. A photograph lets them check.</p><p>I sequenced the images deliberately, moving from the full view (how large, plain and well-worn it is) to two close-ups (the holes and the stains). Each image appears right where the paragraph that interprets it does. As I wrote in the paper, these photographs "serve as evidence rather than embellishment": the shirt is worth very little in money, and its condition is exactly what gives it analytical value.</p></div></div>
+
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 2 · Literature Review, interviews</p><blockquote>“Everything has value, even if it seems like nothing. As long as you can touch it, it can be used.”<cite>My grandmother, personal interview, 21 September 2026</cite></blockquote></figure>
+<div><h3>Bringing in spoken voices</h3><p>The interviews added a second mode: oral history. My uncle's memories of working at a flea market as a young child, and of a calculus class he finished at the top of, give the shirt a setting. My grandmother's words give the philosophy behind keeping it.</p><p>Putting their voices directly on the page, instead of summarizing them, let readers hear the values in their own terms. The photographs show <em>what</em> the shirt is; the interviews explain <em>why</em> it survived.</p></div></div>
+
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 3 · Research Paper, Table 1 codebook</p><div class="shot crop"><img src="img/rp-codebook.jpg" alt="Screenshot of the codebook table in the research paper"></div><figcaption>Page 7 of the research paper: the codebook as a table.</figcaption></figure>
+<div><h3>Tables as a way of writing a method</h3><p>In the research paper, the multimodal choice was a different one. Six codes, each with a definition, would have been a hard-to-follow paragraph. Setting them in a codebook (Table 1) and the ten coded scenes in a coding table (Table 2), with film, timestamp, notes and codes, lets a reader scan my whole dataset at once and check any of my calls against the film.</p><p>This is the genre convention of qualitative research, and I used it because my audience would expect to be able to audit my evidence.</p></div></div>
+</div></div>
+<div class="band next"><div class="wrap"><p><b>Looking forward:</b> I now ask what each piece of evidence needs to be seen in, whether a photo, a table, a quotation or a chart, before I default to a paragraph.</p><a class="btn" href="#literacy">Next: Information literacy</a></div></div>
+</section>
+
+<!-- INFORMATION LITERACY -->
+<section class="page" id="p-literacy">
+<div class="band def"><div class="wrap">
+<div><h1>Information literacy</h1><p class="mode">This page shows success: I gathered primary and secondary sources in both projects and can explain why each one belongs.</p></div>
+<div class="own"><b>In my own words</b><p>Information literacy means judging sources for relevance (does it help answer my question?), credibility (would my research community trust it?), and ethics (am I representing people and ideas fairly, and being honest about my limits?).</p></div>
+</div></div>
+<div class="band"><div class="wrap">
+<div class="art"><div class="ev"><p class="lbl">Artifact 1 · Research Paper, sources by role</p><div class="tbl"><table class="stack"><thead><tr><th>Source</th><th>Type</th><th>Why it is there</th></tr></thead><tbody>
+<tr><td>The six films</td><td>Primary</td><td>The data I coded</td></tr>
+<tr><td>Bush, 17 Mar 2003 address</td><td>Primary</td><td>Real security rhetoric to compare with Palpatine</td></tr>
+<tr><td>Immerwahr; Meyer</td><td>Secondary</td><td>Vietnam and Cold War readings of the originals</td></tr>
+<tr><td>Casey &amp; Kenny; Martins de Matos</td><td>Secondary, legal scholarship</td><td>How weak executives and disinformation enable authoritarianism</td></tr>
+<tr><td>Kocsis; Bridwell et al.; Parkinson</td><td>Secondary</td><td>How the films and real politics influence each other</td></tr>
+</tbody></table></div></div>
+<div><h3>Matching sources to the job they do</h3><p>Each source in my paper answers a different part of my question. The films are my primary data. President Bush's March 2003 address, taken from the White House archive, is a primary source I used so that my Iraq comparison rests on the actual words used, not on someone's summary of them.</p><p>For secondary sources, I looked for peer-reviewed journals (<em>Law &amp; Literature</em>, <em>The Journal of Popular Culture</em>, <em>Journal of Popular Film and Television</em>) and scholarly working papers, because my research community is academic. Where I used a preprint (Immerwahr) or a conference paper (Bridwell et al.), I labeled it as such in my Works Cited so readers can weigh it accordingly.</p></div></div>
+
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 2 · Methodology Section, evaluating sources</p><div class="shot crop"><img src="img/meth-p3.jpg" alt="Screenshot of the Methodology Section describing how sources will be evaluated for authorship, date, purpose and relevance"></div><figcaption>Page 3 of my Methodology Section: criteria for judging historical sources, and the rule about chronology.</figcaption></figure>
+<div><h3>Setting credibility rules before collecting evidence</h3><p>In my Methodology Section I decided how I would judge sources before I gathered them: every historical source would be checked for authorship, publication date, purpose and relevance, and statements from Lucas would be checked against their original context.</p><p>The most important rule I set was about chronology: an event that happened after a film was made cannot explain how it was made, although it can shape later interpretations. I also planned separate spreadsheet columns for evidence of Lucas's intent, for historical analogy and for my own interpretation, so that a thematic similarity would not automatically be read as influence. That rule is why my final paper describes Palpatine and the Iraq War as similar framings rather than claiming one caused the other.</p><p>The ethics of research showed up again in the final paper's Methods section. In my positionality statement I admitted that knowing how the prequels end could bias how I read early scenes, so I recorded dialogue, images and action before interpreting anything.</p><p>In my limitations I named three things a careful reader should know: purposive sampling means I cannot speak to how <em>often</em> themes appear; coding involves interpretation; and Lucas's interviews show only one creator's view of a collaborative film, with no audience responses collected. Stating those limits makes my conclusions more credible, because readers can see exactly where they stop.</p></div></div>
+
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 3 · Literature Review, interviews and Boucher</p><div class="shot crop"><img src="img/mm-context.jpg" alt="Screenshot of the Artifact and Context section of the multimodal analysis"></div><figcaption>The Artifact and Context section, where interview evidence is introduced.</figcaption></figure>
+<div><h3>Using a source carefully when it is not a perfect match</h3><p>Boucher studied affluent climate activists, not immigrant families. Instead of pretending his study was about people like mine, I said so directly and explained what I was borrowing: his vocabulary of "forced frugality" and "waste-not frugality," which let me name the patterns in my interviews.</p><p>The interviews raised their own ethical questions. My uncle's memories of working as a child are personal and painful, so I quoted him with attribution and let his words stand rather than dramatizing them. On this site I refer to my family members by relationship rather than by name.</p></div></div>
+</div></div>
+<div class="band next"><div class="wrap"><p><b>Looking forward:</b> when a source only partly fits, I will say how it fits instead of stretching it.</p><a class="btn" href="#genre">Next: Research genre production</a></div></div>
+</section>
+
+<!-- GENRE -->
+<section class="page" id="p-genre">
+<div class="band def"><div class="wrap">
+<div><h1>Research genre production</h1><p class="mode">This page shows growth: moving from a personal, image-led analysis, to a research proposal, to a formal social-science research report.</p></div>
+<div class="own"><b>In my own words</b><p>Research genre production means knowing that every research genre has its own expectations for structure, evidence and voice, and making deliberate choices within those constraints for the community that will read the work.</p></div>
+</div></div>
+<div class="band"><div class="wrap">
+<style>.cmp{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);background:var(--card);font-size:14.5px}.cmp>div{padding:10px 12px;border-bottom:1px solid var(--line)}.cmp .h{font-weight:700;background:var(--peach2)}.cmp .r{font-weight:600;color:var(--ind)}@media(max-width:760px){.cmp{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}.cmp .r{grid-column:1/-1;background:var(--peach2);border-bottom:0}.cmp .h:first-child{display:none}}</style>
+<div class="cmp" role="table" aria-label="Genre comparison">
+<div class="h" role="columnheader">Choice</div><div class="h" role="columnheader">Literature Review (multimodal analysis)</div><div class="h" role="columnheader">Methodology Section</div><div class="h" role="columnheader">Research Paper</div>
+<div class="r">Community</div><div>Readers interested in material culture and family history</div><div>My instructor and peers, judging whether the plan is sound</div><div>Scholars of film, political rhetoric and foreign policy</div>
+<div class="r">Structure</div><div>Artifact and Context, Materiality, Interviews, Secondary Research, Multimodal Analysis</div><div>Introduction, Primary Data Collection, Data Coding, Limitations, Conclusion</div><div>Introduction and literature, Methods (positionality, data, coding, limitations), Coding Scheme, Findings, Discussion, Conclusion</div>
+<div class="r">Voice</div><div>First person; I am part of the story</div><div>Future tense; "the researcher" in place of "I"</div><div>First person only in Positionality; elsewhere the method speaks</div>
+<div class="r">Primary evidence</div><div>Photographs and family interviews</div><div>Planned: six films, Lucas interviews, presidential speeches, news coverage</div><div>Ten film scenes with timestamps, plus a presidential address</div>
+<div class="r">Analytic lens</div><div>Materiality, applied to one object</div><div>A six-theme codebook, an observation sheet and a spreadsheet</div><div>Six-code qualitative content analysis applied across six films</div>
+</div>
+
+<div class="art" style="border-top:0"><figure class="ev" style="margin:0"><p class="lbl">Artifact 1 · Literature Review (Multimodal Cultural Artifact Analysis)</p><img src="img/shirt-stains.jpg" alt="Close-up of stains on the upper front of the shirt" style="aspect-ratio:4/3;object-fit:cover;width:100%;border:1px solid var(--line)"><figcaption>Fig. 3: wear on the upper portion of the shirt.</figcaption></figure>
+<div><h3>A genre where the object leads</h3><p>The cultural artifact analysis is built around one object, so I let the object organize the paper. Each section looks at the shirt through a different lens: its context, its material condition, the people who used it, and the scholarship that explains them. The constraint here was length and focus. With one shirt, I had to get depth out of detail, which is why the close-up photographs carry so much of the argument.</p><p>Writing in the first person suited this genre because I am part of the shirt's history. I am its most recent owner.</p></div></div>
+
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 2 · Research Paper, Table 2 and Scene-by-Scene Findings</p><div class="shot crop"><img src="img/rp-findings.jpg" alt="Screenshot of the scene-by-scene findings section"></div><figcaption>Page 10: findings organized scene by scene, each tied to its code and timestamp.</figcaption></figure>
+<div><h3>A genre where the method leads</h3><p>The research paper asked for something very different. Social-science research genres expect readers to be able to follow and repeat the method, so I wrote a Methods section with positionality, data collection, coding and limitations. I put the codebook and coding table before the findings so readers see the rules before the results.</p><p>The hardest constraint was keeping Findings and Discussion apart. In Findings I only report what each scene shows and which code it earned. I saved the comparisons to the Iraq War and Vietnam for the Discussion, which is where the genre expects interpretation and outside context to come in.</p></div></div>
+</div></div>
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 3 · Methodology Section</p><div class="shot crop"><img src="img/meth-p2.jpg" alt="Screenshot of the Methodology Section introduction and primary data collection plan"></div><figcaption>Page 2 of my Methodology Section: the plan, written in the future tense.</figcaption></figure>
+<div><h3>A genre that promises instead of reports</h3><p>The Methodology Section is a proposal, and its genre rules are different from both of the other pieces. It is written in the future tense ("data collection will take place through repeated viewings for approximately three weeks") and refers to "the researcher" instead of "I." Its job is to convince a reader that the plan is systematic and repeatable before any results exist.</p><p>The main constraint was justifying my method without findings to lean on. I explained why content analysis fits: I was interpreting existing cultural materials, so there were no participants to recruit. I also listed my limitations up front. Writing this proposal first made the final paper's Methods section much easier, because I was reporting what I had done against a plan I had already defended.</p></div></div>
+</div></div>
+<div class="band next"><div class="wrap"><p><b>Looking forward:</b> lab reports and proposals in my major will have their own conventions, and I now read a genre's structure as a set of reader expectations to work with.</p><a class="btn" href="#knowledge">Next: Contributing knowledge</a></div></div>
+</section>
+
+<!-- KNOWLEDGE -->
+<section class="page" id="p-knowledge">
+<div class="band def"><div class="wrap">
+<div><h1>Contributing knowledge</h1><p class="mode">This page shows success: both projects end with claims built from my own primary evidence and set beside other scholars' work.</p></div>
+<div class="own"><b>In my own words</b><p>Contributing knowledge means drawing conclusions from my own analysis of primary evidence, then showing how those conclusions extend or test what others have said, and why that matters.</p></div>
+</div></div>
+<div class="band"><div class="wrap">
+<style>.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}.cg h4{margin:0 0 8px;font-size:15px}.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 1.5em;align-items:center;gap:8px;font-size:14px;margin:5px 0}.bar{height:18px;display:flex}.bar i{display:block;height:100%}.bar .c{opacity:.35}.row b{text-align:right}@media(max-width:600px){.cg{grid-template-columns:minmax(0,1fr)}}</style>
+<div class="art" style="border-top:0"><div class="ev"><p class="lbl">Artifact 1 · Research Paper, Table 2 tallied by trilogy</p><div class="cg" id="codechart"></div><figcaption>Codes from my coding table (Table 2), with lighter segments for "context" codes. I made this tally for the portfolio. Because I chose scenes purposively, it shows the pattern in my sample, not how often themes appear across the films.</figcaption></div>
+<div><h3>Prequels show how power is gained; originals show how it is used and resisted</h3><p>My main claim came out of the coding, not out of my assumptions. When I lined up the codes, the two trilogies split. The prequel scenes cluster around security and emergency, authoritarianism, and the one democracy code: Palpatine gains power by getting a representative Senate to grant it in a crisis. The original-trilogy scenes cluster around imperialism and rebellion: the Empire using that power on planets like Alderaan and Cloud City, and local people organizing against it.</p><p>That split is my contribution. Scholars had written about each trilogy's politics, but my side-by-side coding shows the six films telling one story about power from two directions.</p></div></div>
+
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 2 · Research Paper, Discussion</p><blockquote>“Iraq illustrates the role of the concept of security as the justification of the need for extraordinary measures, while Vietnam highlights why a powerful army may still encounter strong resistance after it acts.”<cite>Discussion section, research paper</cite></blockquote></figure>
+<div><h3>Putting my findings in conversation with scholars and history</h3><p>In the Discussion I used Casey and Kenny's argument, that a government unable to act in a crisis invites power to concentrate in its executive, to explain why the Senate's grant of emergency powers seems reasonable in the moment. I then compared Palpatine's framing with President Bush's March 2003 case for invading Iraq: both present military action as unavoidable to prevent a future threat.</p><p>For the originals, I built on Immerwahr's reading of the Ewoks and the Viet Cong. My coding of Endor as rebellion supports his point that technological superiority does not guarantee control. The stakes are bigger than <em>Star Wars</em>: the films give audiences a vocabulary for recognizing how fear of insecurity can be used to justify expanding power.</p></div></div>
+
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 3 · Literature Review, Conclusion</p><img src="img/shirt-full.jpg" alt="The full shirt" style="aspect-ratio:4/3;object-fit:cover;width:100%;border:1px solid var(--line)"></figure>
+<div><h3>Turning damage into meaning</h3><p>My shirt analysis reached a conclusion I could not have reached without the interviews: the shirt's meaning was not fixed when it was made. It built up in stages, from assistance to clothing to a reusable possession to a family artifact. Its holes and stains are evidence of how long it was used, not reasons to throw it out.</p><p>Linking that to Boucher's "logics of frugality" let me show that my family's habit fits a wider pattern: behavior formed under economic hardship can last long after the hardship ends. That matters for anyone studying immigrant families, because ordinary, worn objects can hold histories that heirlooms are usually expected to carry.</p></div></div>
+</div></div>
+<div class="band next"><div class="wrap"><p><b>Future research:</b> my paper proposes comparing audience reactions to <em>Return of the Jedi</em> and <em>Revenge of the Sith</em> at release, to test whether viewers connected them to Vietnam and Iraq.</p><a class="btn" href="#revision">Next: Revision</a></div></div>
+</section>
+
+<!-- REVISION -->
+<section class="page" id="p-revision">
+<div class="band def"><div class="wrap">
+<div><h1>Revision</h1><p class="mode">This page shows growth: what I learned about revising between the first project and the second.</p></div>
+<div class="own"><b>In my own words</b><p>Revision means rethinking a draft with my reader in mind: weighing feedback against what I am trying to do, and making deliberate changes to argument, structure and evidence, not only fixing sentences.</p></div>
+</div></div>
+<div class="band"><div class="wrap">
+<div class="art" style="border-top:0"><figure class="ev" style="margin:0"><p class="lbl">Artifact 1 · Literature Review, captions and placement</p><img src="img/shirt-holes.jpg" alt="Close-up of holes" style="aspect-ratio:4/3;object-fit:cover;width:100%;border:1px solid var(--line)"><figcaption>Each figure sits next to the paragraph that interprets it.</figcaption></figure>
+<div><h3>Revising for a reader who cannot hold the shirt</h3><p>The biggest revision decision in my first project was about the photographs. A reader cannot touch the shirt, so each image needed a caption and a paragraph explaining what to notice in it. I placed the full view first so readers get oriented, and added the close-ups later in a dedicated Multimodal Analysis section, so the details land after the reader understands why they matter.</p><p>I also reorganized around materiality so that every section returns to the same claim, instead of reading as a list of facts about the shirt.</p></div></div>
+
+<div class="art"><div class="ev"><p class="lbl">Artifact 2 · Methodology Section → Final Research Paper</p><div class="tbl"><table class="stack"><thead><tr><th>Planned (23 Oct)</th><th>Final (10 Nov)</th></tr></thead><tbody>
+<tr><td>Question about how Lucas <em>integrated</em> geopolitics</td><td>Question about how the films <em>portray</em> power and how that relates to their era</td></tr>
+<tr><td>Five themes named in the introduction</td><td>Six-code codebook, adding security or emergency measures (Table 1)</td></tr>
+<tr><td>Structured observation sheet</td><td>Coding table with film, timestamp, notes and codes (Table 2)</td></tr>
+<tr><td>Researcher's prior knowledge listed as a risk</td><td>Positionality statement and a concrete fix: notes before interpretation</td></tr>
+<tr><td>Vietnam, Cold War, Nixon, Watergate, post-9/11</td><td>Focused on two comparisons: Vietnam and the 2003 Iraq invasion</td></tr>
+</tbody></table></div></div>
+<div><h3>Revising the plan, not just the prose</h3><p>Comparing my Methodology Section with the final paper shows my biggest revisions. The most important was the research question. My plan asked about Lucas's intentions, but my own limitations section admitted that interviews can be retrospective and films are collaborative, so intent could never be proven. I rewrote the question around what the films show, which my evidence could support.</p><p>I also narrowed the historical scope. Five possible contexts became two comparisons I could develop properly, and the observation sheet I planned became the coding table readers see in the paper.</p><p>Revision also meant making my process visible. I added a positionality statement explaining my bias as a long-time fan and the step I took to manage it. I wrote a Limitations section, and I added a paragraph before the codebook explaining that two of my ten examples (Endor and the Separatist war) are wider sequences rather than single scenes, so readers would not be confused by "Extended Sequence" in place of a timestamp.</p><p>These were choices about what my reader needed to trust my findings, which is a different kind of revision from what I did in the first project.</p></div></div>
+
+<div class="art"><figure class="ev" style="margin:0"><p class="lbl">Artifact 3 · What I would revise next</p><div class="tbl"><table><thead><tr><th>Where</th><th>Next revision</th></tr></thead><tbody>
+<tr><td>Research paper, Table 2</td><td>Reconsider the Yavin 4 ceremony: my note links its staging to <em>Triumph of the Will</em>, which also suggests a propaganda (PROP) code worth discussing.</td></tr>
+<tr><td>Research paper, Introduction</td><td>Remove a paragraph that is repeated on page 3 and fix spelling (Vader, Separatists).</td></tr>
+<tr><td>Literature Review</td><td>Develop Eklemezler and Adiloğlu, who are cited but only briefly discussed.</td></tr>
+</tbody></table></div></figure>
+<div><h3>Reading my own final drafts as a reviewer</h3><p>Building this portfolio meant rereading both "final" drafts as an outside reader would, and I found places that still need work. Some are surface-level, like a duplicated paragraph. Others reach the argument itself: the Yavin 4 note in my coding table describes propaganda-style staging, yet I coded the scene only as rebellion. Seeing that gap tells me my codes should follow the evidence I record.</p><p>I now treat "final" as one stage in revision, not the end of it.</p></div></div>
+</div></div>
+<div class="band next"><div class="wrap"><p><b>Looking forward:</b> before I submit work in my major, I will reread it once as a reviewer would, checking claims against my own evidence.</p><a class="btn" href="#conclusion">Next: Conclusion</a></div></div>
+</section>
+
+<!-- CONCLUSION -->
+<section class="page" id="p-conclusion">
+<div class="band def"><div class="wrap">
+<div><h1>What I am taking with me</h1><p class="mode">The habits this semester leaves behind.</p></div>
+<div class="own"><b>In one sentence</b><p>This semester taught me to treat familiar things as evidence and to show my reader exactly how I got from that evidence to my claims.</p></div>
+</div></div>
+<div class="band"><div class="wrap two">
+<div>
+<p>A worn shirt and six science fiction films might seem like an odd pair of research subjects. What they share is that both looked ordinary to me before I studied them. The shirt looked like an old piece of clothing; the films looked like entertainment I already understood. In both cases, careful methods (interviews and photographs, a codebook and timestamps) showed me something I had missed.</p>
+<p>Seeing my Methodology Section next to my final paper shows me how much a plan changes once real evidence comes in. The skills I am carrying forward are concrete. I can map a scholarly conversation before entering it. I can design a method and be honest about its limits. I can choose the right mode for a piece of evidence. And I can match my writing to the expectations of a research genre. Whatever my major asks me to write, from lab reports to proposals, I expect to start the way I started here: by looking more closely at something I thought I already knew.</p>
+<p>Thank you for reading.</p>
+</div>
+<div class="map"><h3>Revisit an outcome</h3>
+<a href="#inquiry">Generating inquiry<span>Questions</span></a>
+<a href="#multimodal">Multiple ways of writing<span>Modes</span></a>
+<a href="#literacy">Information literacy<span>Sources</span></a>
+<a href="#genre">Research genre production<span>Genres</span></a>
+<a href="#knowledge">Contributing knowledge<span>Claims</span></a>
+<a href="#revision">Revision<span>Choices</span></a>
+</div>
+</div></div>
+</section>
+
+<style>footer{background:var(--ink);color:var(--bg);font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}</style>
+<footer class="band" style="padding-block:24px"><div class="wrap"><span>Final ePortfolio · Fall 2026</span></div></footer>
+
+<style>.page img{cursor:zoom-in}
+#lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
+#lb::backdrop{background:rgba(10,8,12,.82)}
+#lb .in{display:grid;place-items:center;width:100%;height:100%;padding:56px 16px 16px;cursor:zoom-out}
+#lb img{max-width:min(1100px,100%);max-height:100%;width:auto;height:auto;object-fit:contain;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.4);animation:zin .18s ease-out}
+#lb button{position:fixed;top:10px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:#111;font-size:24px;line-height:1;cursor:pointer}
+#lb button:focus-visible{outline:3px solid var(--peach)}
+@keyframes zin{from{transform:scale(.92);opacity:.4}to{transform:none;opacity:1}}</style>
+<dialog id="lb" aria-label="Enlarged image"><button type="button" aria-label="Close">×</button><div class="in"><img id="lbi" alt=""></div></dialog>
+<script>
+{
+const scenes=[
+["A New Hope","Destruction of Alderaan","IMP",1],["A New Hope","Luke's reluctance","REB ctx",1],["Return of the Jedi","Battle of Endor","REB",1],["A New Hope","Yavin 4 medal ceremony","REB",1],["Empire Strikes Back","Vader and Lando","IMP",1],
+["Phantom Menace","Blockade of Naboo","IMP",0],["Attack of the Clones","Jar Jar proposes emergency powers","DEM SEC",0],["Attack of the Clones","Separatist pact on Geonosis","SEC ctx",0],["Revenge of the Sith","Palpatine's war on the Separatists","AUTH SEC",0],["Revenge of the Sith","Republic becomes Empire","AUTH PROP SEC",0]];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const codes=c=>c.split(' ').filter(x=>x!=='ctx').map(x=>`<span class="code">${x}${c.includes('ctx')?' context':''}</span>`).join('');
+const order=['IMP','REB','AUTH','SEC','DEM','PROP'];
+const tally=o=>{const t={};order.forEach(k=>t[k]=[0,0]);scenes.filter(s=>s[3]===o).forEach(s=>{const ctx=s[2].includes('ctx');s[2].split(' ').filter(x=>x!=='ctx').forEach(k=>t[k][ctx?1:0]++)});return t};
+const max=4;
+const col=(name,o,color)=>{const t=tally(o);return `<div><h4>${name}</h4>${order.map(k=>{const [a,b]=t[k];return `<div class="row"><span>${k}</span><span class="bar"><i style="width:${a/max*100}%;background:${color}"></i><i class="c" style="width:${b/max*100}%;background:${color}"></i></span><b>${a+b}</b></div>`}).join('')}</div>`};
+document.getElementById('codechart').innerHTML=col('Original trilogy, 5 scenes',1,'var(--red)')+col('Prequel trilogy, 5 scenes',0,'var(--ind)');
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
+document.addEventListener('click',e=>{const im=e.target.closest('.page img');if(!im)return;lbi.src=im.src;lbi.alt=im.alt;try{lb.showModal()}catch(err){lb.setAttribute('open','')}});
+lb.addEventListener('click',()=>{lb.close?lb.close():lb.removeAttribute('open')});
+const ids=['home','inquiry','multimodal','literacy','genre','knowledge','revision','conclusion'];
+const show=()=>{let h=location.hash.slice(1);if(!ids.includes(h))h='home';ids.forEach(i=>document.getElementById('p-'+i).classList.toggle('on',i===h));document.querySelectorAll('#tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+h){a.setAttribute('aria-current','page');a.scrollIntoView({block:'nearest',inline:'nearest'})}else a.removeAttribute('aria-current')});window.scrollTo(0,0)};
+window.addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
